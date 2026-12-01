@@ -14,6 +14,10 @@ pnpm dev
 bun dev
 ```
 
+<!-- site-links -->
+> **[Case completo no site](https://rodrigodionizio.com.br/portfolio/botanaconta/)** · Autor: [Rodrigo Dionízio](https://rodrigodionizio.com.br) — sites, sistemas, redes e automação para pequenos negócios.
+
+
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
